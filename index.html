@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="media/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="media/brand/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="media/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#2E6BC6">
 <title>Hon. Justina Jonas — Member of Parliament, Republic of Namibia</title>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
@@ -16,7 +21,8 @@ body{font-family:'Inter',sans-serif;background:var(--cream);color:var(--ink);ove
 /* NAV */
 .nav{position:sticky;top:0;z-index:100;background:var(--navy);padding:0 3rem;display:flex;align-items:center;justify-content:space-between;height:68px;border-bottom:1px solid rgba(69,123,157,.15);box-shadow:0 2px 20px rgba(0,0,0,.35);}
 .nbrand{display:flex;align-items:center;gap:12px;cursor:pointer;}
-.nav-av{width:40px;height:40px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:14px;color:var(--navy);flex-shrink:0;}
+.nav-av img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;}
+.nav-av{width:40px;height:40px;border-radius:50%;background:transparent;overflow:hidden;box-shadow:0 0 0 2px rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:14px;color:var(--navy);flex-shrink:0;}
 .nav-nm{font-family:'Playfair Display',serif;color:#fff;font-size:15px;font-weight:600;line-height:1.2;}
 .nav-st{font-size:11px;color:rgba(168,218,220,.85);letter-spacing:.05em;}
 .nav-ul{display:flex;gap:2px;list-style:none;}
@@ -391,7 +397,7 @@ textarea.ff{resize:none;height:110px;}
 <!-- NAV -->
 <nav class="nav">
   <div class="nbrand" onclick="go('home')">
-    <div class="nav-av">JJ</div>
+    <div class="nav-av"><img src="media/brand/jj-avatar.png" alt="Hon. Justina Jonas" width="40" height="40"></div>
     <div><div class="nav-nm">Hon. Justina Jonas</div><div class="nav-st">Member of Parliament</div></div>
   </div>
   <ul class="nav-ul">
